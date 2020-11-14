@@ -9,3 +9,9 @@ Viktorija Mageroska heads our marketing outreach team and is always actively loo
  By gathering company and director details from various sources including Companies House, the Registry Trust and local Gazettes, we aim to be your sole resource for Company Checking. All the information you need in one, easy to use website.
 
 RA is free to use, with unlimited company searches and basic information including registration details, key financials and director records, available at your fingertips instantly - at no charge. You can find graphed key financials for all UK companies including Cash at Bank, Net Worth, Current and Total Liabilities and we will continue to add more free data including further financial analysis, director details and related companies. 
+
+We are a privately held company specialising in the provision of UK Business Intelligence, our backgrounds are in Finance and Accountancy, so we are ideally placed to understand the needs and requirements of our users.
+
+Our database now has more than 4.5million UK companies and we are adding more each time companies house refreshes.
+
+Our site is the sister site to the popular Article Alley site and you’ll find a lot of our data is shared with sibling
